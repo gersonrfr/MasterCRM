@@ -1,0 +1,28 @@
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds
+dist/
+build/
+.next/
+**/dist/
+**/build/
+**/.next/
+coverage/
+**/coverage/
+
+# Runtime files
+uploads/
+*.log
+
+# Tooling
+.turbo/
+.vercel/

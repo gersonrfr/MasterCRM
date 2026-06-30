@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew --version)",
+      "Bash(npm --version)",
+      "Bash(brew install *)",
+      "Bash(railway --version)",
+      "Bash(railway whoami *)",
+      "Bash(railway init *)",
+      "Bash(railway status *)",
+      "Bash(railway add *)",
+      "Bash(railway variables *)",
+      "Bash(cd *)",
+      "Bash(railway service *)",
+      "Bash(railway up *)",
+      "Bash(tee /tmp/railway_api_deploy.log)",
+      "Bash(node *)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(railway volume *)",
+      "Bash(railway logs *)",
+      "Bash(tee /tmp/api_deploy.log)",
+      "Bash(docker --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
