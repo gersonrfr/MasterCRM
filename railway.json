@@ -2,13 +2,13 @@
   "$schema": "https://railway.app/railway.schema.json",
   "services": {
     "api-service": {
-      "dockerfile": "Dockerfile.api"
+      "rootDirectory": "chat-bullq-api"
     },
     "web": {
-      "dockerfile": "Dockerfile.web"
+      "rootDirectory": "chat-bullq-web"
     },
     "mcp": {
-      "dockerfile": "Dockerfile.mcp"
+      "rootDirectory": "chat-bullq-mcp"
     }
   }
 }
