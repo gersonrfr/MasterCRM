@@ -1,0 +1,14 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "services": {
+    "api-service": {
+      "rootDirectory": "chat-bullq-api"
+    },
+    "web": {
+      "rootDirectory": "chat-bullq-web"
+    },
+    "mcp": {
+      "rootDirectory": "chat-bullq-mcp"
+    }
+  }
+}
